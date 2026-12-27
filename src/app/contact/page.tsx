@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
@@ -170,13 +170,13 @@ export default function ContactPage() {
                     </div>
                   ))}
 
-                  {/* WhatsApp — dedicated animated CTA so one click opens wa.me
+                  {/* WhatsApp â€” dedicated animated CTA so one click opens wa.me
                       in a new tab without touching the shared info-card logic. */}
                   <motion.a
-                    href="https://wa.me/923239163815?text=Hi%20Nizam%2C%20I%27d%20like%20to%20discuss%20a%20project"
+                    href="https://wa.me/923329163815?text=Hi%20Nizam%2C%20I%27d%20like%20to%20discuss%20a%20project"
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="Chat on WhatsApp at +923239163815"
+                    aria-label="Chat on WhatsApp at +923329163815"
                     className="group relative flex items-center gap-4 rounded-2xl glass gradient-border p-3.5 cursor-pointer border border-accent-electric/15 hover:border-accent-electric/50 hover:bg-surface-elevated/60 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-electric focus-visible:ring-offset-2 focus-visible:ring-offset-bg-base"
                     animate={reduceMotion ? undefined : { y: [0, -5, 0] }}
                     transition={
@@ -187,7 +187,7 @@ export default function ContactPage() {
                     whileHover={reduceMotion ? undefined : { scale: 1.025 }}
                     whileTap={reduceMotion ? undefined : { scale: 0.98 }}
                   >
-                    {/* Pulsing glow ring — always on unless reduced motion. */}
+                    {/* Pulsing glow ring â€” always on unless reduced motion. */}
                     <span className="relative flex w-11 h-11 shrink-0 items-center justify-center">
                       {!reduceMotion && (
                         <motion.span
@@ -210,7 +210,7 @@ export default function ContactPage() {
                         WhatsApp
                       </span>
                       <span className="text-sm text-text-primary group-hover:text-accent-blue transition-colors truncate block">
-                        +923239163815
+                        +923329163815
                       </span>
                     </span>
                   </motion.a>
@@ -219,7 +219,7 @@ export default function ContactPage() {
 
               <div className="relative z-10 mt-10 pt-6 border-t border-white/10">
                 <p className="text-xs text-text-muted">
-                  Typically replies within 24–48 hours.
+                  Typically replies within 24â€“48 hours.
                 </p>
               </div>
             </div>

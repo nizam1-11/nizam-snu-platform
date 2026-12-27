@@ -1,9 +1,9 @@
-const BASE_URL =
+﻿const BASE_URL =
   process.env.NEXT_PUBLIC_APP_URL ||
   "https://nizam-snu-platform.nizam-snu-platform.workers.dev";
 
 export async function GET() {
-  const body = `# Syed Nizam Uddin — SNU Automation
+  const body = `# Syed Nizam Uddin â€” SNU Automation
 
 > Independent developer building AI-powered applications, automation systems and software products.
 
@@ -23,7 +23,7 @@ SNU Automation is a Windows desktop app for bulk video downloading, Facebook Pag
 
 ## Contact
 - Contact page: ${BASE_URL}/contact
-- WhatsApp: +923239163815
+- WhatsApp: +923329163815
 - GitHub: https://github.com/nizam1-11
 
 ## Content use

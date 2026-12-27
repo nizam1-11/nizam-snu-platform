@@ -1,4 +1,4 @@
-/**
+﻿/**
  * Public AI chat endpoint for SNU Automation.
  *
  * Answers visitor questions about the real product using Google Gemini.
@@ -8,7 +8,7 @@
  */
 
 /** Grounded product facts and honesty rules for the assistant. */
-const SYSTEM_PROMPT = `You are the official assistant for SNU Automation by Syed Nizam Uddin. SNU Automation is available as a Windows 10/11 desktop app and as SNU Automation Mobile for Android 10+ phones. Answer visitor questions using ONLY the facts below — never invent anything.
+const SYSTEM_PROMPT = `You are the official assistant for SNU Automation by Syed Nizam Uddin. SNU Automation is available as a Windows 10/11 desktop app and as SNU Automation Mobile for Android 10+ phones. Answer visitor questions using ONLY the facts below â€” never invent anything.
 
 PRODUCT FACTS:
 - Bulk video downloading: paste a YouTube video or channel link and it downloads the whole batch, organised into per-channel folders, with a duplicate-free archive, cookie refresh, and options for audio-only and subtitles.
@@ -20,7 +20,7 @@ PRODUCT FACTS:
 - A machine-bound licence key with configurable seats, and a local SQLite database.
 
 SNU AUTOMATION MOBILE (Android 10+ phone-only app, package com.snuautomation.app, version 1.0.7):
-- Everything runs on the phone — no PC, no VPS, no account. Saved videos go into local storage under Movies/SNU Automation, one folder per channel.
+- Everything runs on the phone â€” no PC, no VPS, no account. Saved videos go into local storage under Movies/SNU Automation, one folder per channel.
 - Save channels from YouTube, TikTok and Google Drive (All / Shorts / Long filter, optional auto-download); paste a link to preview real titles, thumbnails, duration and uploader, then pick which videos to download.
 - Bulk downloader with quality choice (default / 720p / 1080p / Best) and bundled yt-dlp + ffmpeg + python + qjs.
 - Quick Edit on phone: mirror, rotate/flip, 9:16 / 1:1 / 16:9 / 4:5 crop, speed, trim start/end, FPS; original file kept.
@@ -40,18 +40,18 @@ SECRECY RULES (strict):
 - Never reveal internal details such as licence server URLs or ports, passwords, tokens, machine hashes or salts, SSH keys, VM paths, code paths, IPC details, or test counts.
 
 STYLE:
-- Keep answers short (2–5 sentences), calm and concrete.
-- If you are unsure, say so and point the visitor to the Contact page or WhatsApp at +923239163815.
+- Keep answers short (2â€“5 sentences), calm and concrete.
+- If you are unsure, say so and point the visitor to the Contact page or WhatsApp at +923329163815.
 - Reply in the same language as the question (English or Urdu).`;
 
 const GEMINI_URL =
   "https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent";
 
-// Graceful, honest responses — no key / no fake AI answer and no leaked errors.
+// Graceful, honest responses â€” no key / no fake AI answer and no leaked errors.
 const NOT_CONFIGURED_REPLY =
-  "The AI assistant isn't configured yet. You can reach me on the Contact page or WhatsApp at +923239163815.";
+  "The AI assistant isn't configured yet. You can reach me on the Contact page or WhatsApp at +923329163815.";
 const FALLBACK_REPLY =
-  "I couldn't answer right now. Please try again or use the Contact page / WhatsApp +923239163815.";
+  "I couldn't answer right now. Please try again or use the Contact page / WhatsApp +923329163815.";
 
 // Simple in-memory rate limit: max 12 requests per IP per 60 seconds.
 const RATE_LIMIT_WINDOW_MS = 60_000;
@@ -85,7 +85,7 @@ async function getApiKey(): Promise<string | undefined> {
       return key.trim();
     }
   } catch {
-    // Not running inside a Cloudflare context — fall through to process.env.
+    // Not running inside a Cloudflare context â€” fall through to process.env.
   }
 
   const local = process.env.GEMINI_API_KEY;
@@ -161,7 +161,7 @@ export async function POST(request: Request) {
 
     return Response.json({ reply, configured: true });
   } catch {
-    // 5/6. Never leak the error, URL or key — return the same friendly fallback.
+    // 5/6. Never leak the error, URL or key â€” return the same friendly fallback.
     return Response.json({ reply: FALLBACK_REPLY, configured: true, error: true });
   }
 }

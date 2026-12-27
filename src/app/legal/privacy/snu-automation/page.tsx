@@ -1,7 +1,7 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 
-/* ── Copy transcribed verbatim from privacy-copy.json (source of truth) ── */
+/* â”€â”€ Copy transcribed verbatim from privacy-copy.json (source of truth) â”€â”€ */
 
 type PolicySection = {
   heading: string;
@@ -80,7 +80,7 @@ const policy: ProductPolicy = {
   ],
 };
 
-/* ── Page ─────────────────────────────────────────────────────────────── */
+/* â”€â”€ Page â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 
 export default function SnuAutomationPrivacyPage() {
   return (
@@ -150,12 +150,12 @@ export default function SnuAutomationPrivacyPage() {
           </a>{" "}
           or WhatsApp{" "}
           <a
-            href="https://wa.me/923239163815"
+            href="https://wa.me/923329163815"
             target="_blank"
             rel="noopener noreferrer"
             className="font-medium text-accent-electric transition-colors hover:text-text-primary"
           >
-            +923239163815
+            +923329163815
           </a>
           .
         </p>

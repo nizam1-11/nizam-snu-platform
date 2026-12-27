@@ -1,11 +1,11 @@
-"use client";
+﻿"use client";
 
-const WHATSAPP_NUMBER = "+923239163815";
+const WHATSAPP_NUMBER = "+923329163815";
 const WHATSAPP_URL =
-  "https://wa.me/923239163815?text=Hi%20Nizam%2C%20I%27d%20like%20to%20discuss%20a%20project";
+  "https://wa.me/923329163815?text=Hi%20Nizam%2C%20I%27d%20like%20to%20discuss%20a%20project";
 
 /**
- * Hand-authored WhatsApp brand mark — lucide ships no brand icons, so this is
+ * Hand-authored WhatsApp brand mark â€” lucide ships no brand icons, so this is
  * inlined. Inherits `currentColor` (the gold accent) like the old sparkle icon.
  */
 export function WhatsAppIcon({ className }: { className?: string }) {
@@ -25,7 +25,7 @@ export function WhatsAppIcon({ className }: { className?: string }) {
  * Floating gold WhatsApp shortcut. Reuses the old floating toggle's footprint
  * (bottom-right, z-150, glass-strong, gold accent) and uses
  * the same responsive positioning so mobile + desktop both get a tap target.
- * It is a plain link — no JS state, works with touch/keyboard/mouse alike.
+ * It is a plain link â€” no JS state, works with touch/keyboard/mouse alike.
  */
 export function WhatsAppButton() {
   return (
@@ -34,7 +34,7 @@ export function WhatsAppButton() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label={`Chat on WhatsApp (${WHATSAPP_NUMBER})`}
-      title={`Chat on WhatsApp — ${WHATSAPP_NUMBER}`}
+      title={`Chat on WhatsApp â€” ${WHATSAPP_NUMBER}`}
       className="glass-strong pointer-events-auto fixed bottom-4 right-4 z-[150] inline-flex items-center gap-1.5 rounded-full border border-accent-electric/20 px-3 py-2 text-[11px] font-medium text-accent-electric shadow-lg shadow-accent-blue/20 transition-colors hover:border-accent-electric/50 hover:bg-surface-elevated focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-electric focus-visible:ring-offset-2 focus-visible:ring-offset-bg-base sm:bottom-6 sm:right-6 sm:gap-2 sm:px-4 sm:py-2.5 sm:text-sm"
     >
       <WhatsAppIcon className="h-4 w-4 shrink-0 sm:h-5 sm:w-5" />

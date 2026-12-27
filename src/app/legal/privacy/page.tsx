@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import {
   ArrowRight,
   FolderKanban,
@@ -10,7 +10,7 @@ import type { LucideIcon } from "lucide-react";
 
 import { Reveal, Stagger, StaggerItem } from "@/components/motion/Reveal";
 
-/* ── Copy transcribed verbatim from privacy-copy.json (source of truth) ── */
+/* â”€â”€ Copy transcribed verbatim from privacy-copy.json (source of truth) â”€â”€ */
 
 const INTRO =
   "This policy covers the SNU Automation portfolio site and its three apps: SNU Automation and SNU Clipper for Windows, and SNU Automation Mobile for Android. The site is a portfolio for Syed Nizam Uddin, who operates as SNU Automation. The apps are local-first: desktop job and workflow data stays on your Windows machine, and mobile videos, edits and workflow data stay on your Android phone. This policy explains what the website handles, what stays on your device, and which services are involved.";
@@ -106,7 +106,7 @@ const SITE_SECTIONS: PolicySection[] = [
   {
     heading: "Contact",
     paragraphs: [
-      "Questions about this policy can be sent to nizam14010@gmail.com or WhatsApp +923239163815.",
+      "Questions about this policy can be sent to nizam14010@gmail.com or WhatsApp +923329163815.",
     ],
     bullets: [],
   },
@@ -118,7 +118,7 @@ const CARD_LINK =
 const READ_MORE =
   "mt-6 inline-flex items-center gap-2 text-sm font-semibold text-accent-electric";
 
-/* ── Page ─────────────────────────────────────────────────────────────── */
+/* â”€â”€ Page â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 
 export default function PrivacyIndexPage() {
   return (
@@ -174,7 +174,7 @@ export default function PrivacyIndexPage() {
             );
           })}
 
-          {/* Compact card → on-page website section */}
+          {/* Compact card â†’ on-page website section */}
           <StaggerItem className="md:col-span-3">
             <a
               href="#website"

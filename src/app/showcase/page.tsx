@@ -9,6 +9,7 @@ import {
   Monitor,
   Scissors,
   ShieldCheck,
+  Smartphone,
   Workflow,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
@@ -201,7 +202,8 @@ const faqs = [
   {
     id: "1",
     question: "Is it Windows only?",
-    answer: "Yes. It is a Windows 10/11 desktop app. There is no web or mobile version.",
+    answer:
+      "No. SNU Automation is available for Windows 10/11 desktop and as SNU Automation Mobile for Android 10+ phones. They use separate licence keys — PC keys do not work on phones.",
   },
   {
     id: "2",
@@ -291,6 +293,10 @@ export default function ShowcasePage() {
                     <Link href="/download" className={PRIMARY_CTA}>
                       <Download aria-hidden="true" className="h-5 w-5" />
                       Download for Windows
+                    </Link>
+                    <Link href="/api/download/mobile" className={SECONDARY_CTA}>
+                      <Smartphone aria-hidden="true" className="h-5 w-5" />
+                      Download for Mobile
                     </Link>
                     <Link href="#how-it-works" className={SECONDARY_CTA}>
                       See how it works
@@ -543,7 +549,7 @@ export default function ShowcasePage() {
                   Keep your weekly posting steady without repeating the same
                   manual steps.
                 </h2>
-                <div className="mt-8">
+                <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
                   <a
                     href={FINAL_CTA_URL}
                     className={PRIMARY_CTA}
@@ -551,7 +557,14 @@ export default function ShowcasePage() {
                     <Monitor aria-hidden="true" className="h-5 w-5" />
                     Download for Windows
                   </a>
+                  <a href="/api/download/mobile" className={SECONDARY_CTA}>
+                    <Smartphone aria-hidden="true" className="h-5 w-5" />
+                    Download for Mobile
+                  </a>
                 </div>
+                <p className="mx-auto mt-5 max-w-xl text-xs leading-relaxed text-text-secondary">
+                  Android 10+ · Allow &quot;Install from this source&quot; if prompted · Mobile licence key required.
+                </p>
               </div>
             </Reveal>
           </div>

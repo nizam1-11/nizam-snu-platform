@@ -4,6 +4,7 @@ import {
   FolderKanban,
   Globe,
   Scissors,
+  Smartphone,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
@@ -12,7 +13,7 @@ import { Reveal, Stagger, StaggerItem } from "@/components/motion/Reveal";
 /* ── Copy transcribed verbatim from privacy-copy.json (source of truth) ── */
 
 const INTRO =
-  "This policy covers the SNU Automation portfolio site and its two desktop apps, SNU Automation and SNU Clipper. The site is a portfolio for Syed Nizam Uddin, who operates as SNU Automation. The two apps are local-first: they keep your project and job data on your own Windows machine. This policy explains what the website handles, what stays on your device, and which services are involved.";
+  "This policy covers the SNU Automation portfolio site and its three apps: SNU Automation and SNU Clipper for Windows, and SNU Automation Mobile for Android. The site is a portfolio for Syed Nizam Uddin, who operates as SNU Automation. The apps are local-first: desktop job and workflow data stays on your Windows machine, and mobile videos, edits and workflow data stay on your Android phone. This policy explains what the website handles, what stays on your device, and which services are involved.";
 
 type PolicySection = {
   heading: string;
@@ -41,6 +42,13 @@ const PRODUCTS: ProductLink[] = [
     summary:
       "A fully offline Windows AI video clipper using local Whisper transcription. No account, no watermark, no limits.",
     icon: Scissors,
+  },
+  {
+    slug: "snu-automation-mobile",
+    name: "SNU Automation Mobile",
+    summary:
+      "A phone-only Android app for saving videos, quick edits and Facebook Page posting. Everything stays on your phone, activated with a phone-bound Mobile licence key.",
+    icon: Smartphone,
   },
 ];
 
@@ -128,14 +136,14 @@ export default function PrivacyIndexPage() {
             {INTRO}
           </p>
           <p className="mt-4 text-xs text-text-secondary">
-            Last updated: November 2026
+            Last updated: December 2026
           </p>
         </header>
       </Reveal>
 
       {/* Product policies */}
       <section className="mt-12" aria-label="Product privacy policies">
-        <Stagger className="grid grid-cols-1 gap-5 md:grid-cols-2">
+        <Stagger className="grid grid-cols-1 gap-5 md:grid-cols-3">
           {PRODUCTS.map((product) => {
             const Icon = product.icon;
             return (
@@ -167,7 +175,7 @@ export default function PrivacyIndexPage() {
           })}
 
           {/* Compact card → on-page website section */}
-          <StaggerItem className="md:col-span-2">
+          <StaggerItem className="md:col-span-3">
             <a
               href="#website"
               aria-label="Read the website privacy policy on this page"
